@@ -1,0 +1,137 @@
+.features-page {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.features-hero {
+  padding: 150px 0 80px;
+  text-align: center;
+}
+
+.features-hero h1 {
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+  background: linear-gradient(135deg, #ffffff 0%, #b8b8d4 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.features-grid-section {
+  padding: 80px 0;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.feature-card {
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.feature-icon {
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+}
+
+.feature-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  color: white;
+}
+
+/* How It Works */
+.how-it-works {
+  padding: 100px 0;
+  background: linear-gradient(135deg, rgba(61, 169, 252, 0.05) 0%, rgba(147, 51, 234, 0.05) 100%);
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-top: 60px;
+}
+
+.step-card {
+  position: relative;
+}
+
+.step-number {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--accent-blue);
+  opacity: 0.3;
+  margin-bottom: 20px;
+}
+
+.step-card h3 {
+  font-size: 1.5rem;
+  color: white;
+  margin-bottom: 15px;
+}
+
+/* Benefits */
+.benefits-section {
+  padding: 100px 0;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+  margin-top: 60px;
+}
+
+.benefit-card {
+  padding: 40px;
+  background: rgba(61, 169, 252, 0.05);
+  border: 1px solid rgba(61, 169, 252, 0.2);
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.benefit-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(61, 169, 252, 0.4);
+  background: rgba(61, 169, 252, 0.1);
+}
+
+.benefit-card h3 {
+  font-size: 1.3rem;
+  color: white;
+  margin-bottom: 15px;
+}
+
+/* CTA */
+.features-cta {
+  padding: 120px 0;
+  text-align: center;
+  background: linear-gradient(135deg, rgba(147, 51, 234, 0.1) 0%, rgba(61, 169, 252, 0.1) 100%);
+}
+
+.features-cta h2 {
+  margin-bottom: 20px;
+}
+
+.features-cta p {
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .features-hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .features-grid,
+  .steps-grid,
+  .benefits-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
